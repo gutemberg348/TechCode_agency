@@ -1,0 +1,32 @@
+# Environment and deployment secrets
+.env
+.env.*
+!.env.example
+.ftpconfig
+.htpasswd
+*.pem
+*.key
+
+# PHP and JavaScript dependencies
+/vendor/
+/node_modules/
+
+# Runtime data and generated files
+/tmp/
+/test-results/
+/playwright-report/
+/backups/
+/painel/uploads/
+*.log
+*.cache
+
+# Local tools and editor settings
+/.agents/
+/.idea/
+/.vscode/
+.DS_Store
+Thumbs.db
+
+# Experimental local files
+/legacy/prototypes/
+curriculo/
